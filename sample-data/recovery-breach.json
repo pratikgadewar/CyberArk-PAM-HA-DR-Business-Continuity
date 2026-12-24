@@ -1,0 +1,61 @@
+{
+  "scenario_id": "DEMO-BREACH",
+  "outage_at": "2026-01-15T10:00:00Z",
+  "recovery_point_at": "2026-01-15T09:20:00Z",
+  "service_restored_at": "2026-01-15T11:20:00Z",
+  "assessed_at": "2026-01-15T11:30:00Z",
+  "rpo_target_minutes": 15,
+  "rto_target_minutes": 60,
+  "checks": [
+    {
+      "gate_id": "G01",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G01"
+    },
+    {
+      "gate_id": "G02",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G02"
+    },
+    {
+      "gate_id": "G03",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G03"
+    },
+    {
+      "gate_id": "G04",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G04"
+    },
+    {
+      "gate_id": "G05",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G05"
+    },
+    {
+      "gate_id": "G06",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G06"
+    },
+    {
+      "gate_id": "G07",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G07"
+    },
+    {
+      "gate_id": "G08",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G08"
+    },
+    {
+      "gate_id": "G09",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G09"
+    },
+    {
+      "gate_id": "G10",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G10"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+test_breach (test_recovery.RecoveryTests.test_breach) ... ok
+test_claimed_restore_without_acceptance (test_recovery.RecoveryTests.test_claimed_restore_without_acceptance) ... ok
+test_cli_exit_codes (test_recovery.RecoveryTests.test_cli_exit_codes) ... ok
+test_duplicate_gate (test_recovery.RecoveryTests.test_duplicate_gate) ... ok
+test_duplicate_json_key (test_recovery.RecoveryTests.test_duplicate_json_key) ... ok
+test_elapsed_rto_breach_without_restore (test_recovery.RecoveryTests.test_elapsed_rto_breach_without_restore) ... ok
+test_exact_thresholds (test_recovery.RecoveryTests.test_exact_thresholds) ... ok
+test_invalid_chronology (test_recovery.RecoveryTests.test_invalid_chronology) ... ok
+test_invalid_status (test_recovery.RecoveryTests.test_invalid_status) ... ok
+test_invalid_target (test_recovery.RecoveryTests.test_invalid_target) ... ok
+test_met (test_recovery.RecoveryTests.test_met) ... ok
+test_missing_gate (test_recovery.RecoveryTests.test_missing_gate) ... ok
+test_nonfictional_evidence (test_recovery.RecoveryTests.test_nonfictional_evidence) ... ok
+test_pass_without_evidence (test_recovery.RecoveryTests.test_pass_without_evidence) ... ok
+test_primary_writer_isolation_blocks (test_recovery.RecoveryTests.test_primary_writer_isolation_blocks) ... ok
+test_subminute_breach (test_recovery.RecoveryTests.test_subminute_breach) ... ok
+test_unattested_recovery_point (test_recovery.RecoveryTests.test_unattested_recovery_point) ... ok
+test_unknown (test_recovery.RecoveryTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.245s
+
+OK

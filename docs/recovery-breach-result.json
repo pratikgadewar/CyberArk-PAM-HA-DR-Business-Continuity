@@ -1,0 +1,92 @@
+{
+  "scenario_id": "DEMO-BREACH",
+  "scope": "Fictional offline exercise; not production recovery approval",
+  "decision": "HOLD",
+  "objectives": [
+    {
+      "objective": "RPO",
+      "target_minutes": 15,
+      "observed_minutes": 40.0,
+      "status": "BREACHED"
+    },
+    {
+      "objective": "RTO",
+      "target_minutes": 60,
+      "observed_minutes": 80.0,
+      "status": "BREACHED"
+    }
+  ],
+  "elapsed_at_assessment_minutes": 90.0,
+  "restoration_confirmed_by_input": true,
+  "counts": {
+    "PASS": 10,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "checks": [
+    {
+      "gate_id": "G01",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G01",
+      "check": "Incident scope and authority recorded"
+    },
+    {
+      "gate_id": "G02",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G02",
+      "check": "Primary writer isolation confirmed"
+    },
+    {
+      "gate_id": "G03",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G03",
+      "check": "Recovery point integrity attested"
+    },
+    {
+      "gate_id": "G04",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G04",
+      "check": "Approved recovery approach reviewed"
+    },
+    {
+      "gate_id": "G05",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G05",
+      "check": "Authentication and authorized access tested"
+    },
+    {
+      "gate_id": "G06",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G06",
+      "check": "Password-management workflow tested"
+    },
+    {
+      "gate_id": "G07",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G07",
+      "check": "Session and recording workflow tested"
+    },
+    {
+      "gate_id": "G08",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G08",
+      "check": "Application credential workflow tested"
+    },
+    {
+      "gate_id": "G09",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G09",
+      "check": "Audit and security controls verified"
+    },
+    {
+      "gate_id": "G10",
+      "status": "PASS",
+      "evidence_id": "DEMO-BREACH-G10",
+      "check": "Business owner acceptance recorded"
+    }
+  ],
+  "blockers": [
+    "RPO: BREACHED",
+    "RTO: BREACHED"
+  ]
+}

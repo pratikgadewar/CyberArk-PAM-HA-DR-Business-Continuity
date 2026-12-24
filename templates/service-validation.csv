@@ -1,0 +1,7 @@
+gate_id,workflow,positive_test,negative_test,status,evidence_id,reviewer
+G05,PVWA,Authorized access,Denied unauthorized access,PENDING,,
+G06,CPM,Approved test account action,Controlled failure,PENDING,,
+G07,PSM,Permitted session and recording,Denied unauthorized session,PENDING,,
+G08,CP-CCP,Authorized test application,Denied unauthorized retrieval,PENDING,,
+G09,Audit,Authorized review,Unauthorized access denied,PENDING,,
+G10,Business acceptance,Agreed workflows complete,Exceptions documented,PENDING,,

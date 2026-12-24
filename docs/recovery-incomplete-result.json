@@ -1,0 +1,100 @@
+{
+  "scenario_id": "DEMO-INCOMPLETE",
+  "scope": "Fictional offline exercise; not production recovery approval",
+  "decision": "HOLD",
+  "objectives": [
+    {
+      "objective": "RPO",
+      "target_minutes": 15,
+      "observed_minutes": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "objective": "RTO",
+      "target_minutes": 60,
+      "observed_minutes": null,
+      "status": "UNKNOWN"
+    }
+  ],
+  "elapsed_at_assessment_minutes": 25.0,
+  "restoration_confirmed_by_input": false,
+  "counts": {
+    "PASS": 2,
+    "FAIL": 0,
+    "PENDING": 8
+  },
+  "checks": [
+    {
+      "gate_id": "G01",
+      "status": "PASS",
+      "evidence_id": "DEMO-INCOMPLETE-G01",
+      "check": "Incident scope and authority recorded"
+    },
+    {
+      "gate_id": "G02",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Primary writer isolation confirmed"
+    },
+    {
+      "gate_id": "G03",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Recovery point integrity attested"
+    },
+    {
+      "gate_id": "G04",
+      "status": "PASS",
+      "evidence_id": "DEMO-INCOMPLETE-G04",
+      "check": "Approved recovery approach reviewed"
+    },
+    {
+      "gate_id": "G05",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Authentication and authorized access tested"
+    },
+    {
+      "gate_id": "G06",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Password-management workflow tested"
+    },
+    {
+      "gate_id": "G07",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Session and recording workflow tested"
+    },
+    {
+      "gate_id": "G08",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Application credential workflow tested"
+    },
+    {
+      "gate_id": "G09",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Audit and security controls verified"
+    },
+    {
+      "gate_id": "G10",
+      "status": "PENDING",
+      "evidence_id": "",
+      "check": "Business owner acceptance recorded"
+    }
+  ],
+  "blockers": [
+    "G02: PENDING",
+    "G03: PENDING",
+    "G05: PENDING",
+    "G06: PENDING",
+    "G07: PENDING",
+    "G08: PENDING",
+    "G09: PENDING",
+    "G10: PENDING",
+    "RPO: UNKNOWN",
+    "RTO: UNKNOWN"
+  ]
+}

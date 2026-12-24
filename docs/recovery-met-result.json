@@ -1,0 +1,89 @@
+{
+  "scenario_id": "DEMO-MET",
+  "scope": "Fictional offline exercise; not production recovery approval",
+  "decision": "REVIEW_READY",
+  "objectives": [
+    {
+      "objective": "RPO",
+      "target_minutes": 15,
+      "observed_minutes": 5.0,
+      "status": "MET"
+    },
+    {
+      "objective": "RTO",
+      "target_minutes": 60,
+      "observed_minutes": 35.0,
+      "status": "MET"
+    }
+  ],
+  "elapsed_at_assessment_minutes": 40.0,
+  "restoration_confirmed_by_input": true,
+  "counts": {
+    "PASS": 10,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "checks": [
+    {
+      "gate_id": "G01",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G01",
+      "check": "Incident scope and authority recorded"
+    },
+    {
+      "gate_id": "G02",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G02",
+      "check": "Primary writer isolation confirmed"
+    },
+    {
+      "gate_id": "G03",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G03",
+      "check": "Recovery point integrity attested"
+    },
+    {
+      "gate_id": "G04",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G04",
+      "check": "Approved recovery approach reviewed"
+    },
+    {
+      "gate_id": "G05",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G05",
+      "check": "Authentication and authorized access tested"
+    },
+    {
+      "gate_id": "G06",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G06",
+      "check": "Password-management workflow tested"
+    },
+    {
+      "gate_id": "G07",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G07",
+      "check": "Session and recording workflow tested"
+    },
+    {
+      "gate_id": "G08",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G08",
+      "check": "Application credential workflow tested"
+    },
+    {
+      "gate_id": "G09",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G09",
+      "check": "Audit and security controls verified"
+    },
+    {
+      "gate_id": "G10",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G10",
+      "check": "Business owner acceptance recorded"
+    }
+  ],
+  "blockers": []
+}

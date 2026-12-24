@@ -1,0 +1,61 @@
+{
+  "scenario_id": "DEMO-MET",
+  "outage_at": "2026-01-15T10:00:00Z",
+  "recovery_point_at": "2026-01-15T09:55:00Z",
+  "service_restored_at": "2026-01-15T10:35:00Z",
+  "assessed_at": "2026-01-15T10:40:00Z",
+  "rpo_target_minutes": 15,
+  "rto_target_minutes": 60,
+  "checks": [
+    {
+      "gate_id": "G01",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G01"
+    },
+    {
+      "gate_id": "G02",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G02"
+    },
+    {
+      "gate_id": "G03",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G03"
+    },
+    {
+      "gate_id": "G04",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G04"
+    },
+    {
+      "gate_id": "G05",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G05"
+    },
+    {
+      "gate_id": "G06",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G06"
+    },
+    {
+      "gate_id": "G07",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G07"
+    },
+    {
+      "gate_id": "G08",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G08"
+    },
+    {
+      "gate_id": "G09",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G09"
+    },
+    {
+      "gate_id": "G10",
+      "status": "PASS",
+      "evidence_id": "DEMO-MET-G10"
+    }
+  ]
+}

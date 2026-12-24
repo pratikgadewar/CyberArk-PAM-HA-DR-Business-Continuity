@@ -1,0 +1,6 @@
+workflow_id,workflow,criticality,rpo_target_minutes,rto_target_minutes,owner,review_status
+DEMO-01,Privileged access,,,,,PENDING
+DEMO-02,Password management,,,,,PENDING
+DEMO-03,Session access and recording,,,,,PENDING
+DEMO-04,Application credential access,,,,,PENDING
+DEMO-05,Audit visibility,,,,,PENDING
