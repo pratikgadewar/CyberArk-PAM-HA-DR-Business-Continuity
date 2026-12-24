@@ -1,0 +1,24 @@
+Scenario: DEMO-BREACH
+
+[32;1mobjective[0m[32;1m target_minutes[0m[32;1m observed_minutes[0m[32;1m status[0m
+[32;1m---------[0m [32;1m--------------[0m [32;1m----------------[0m [32;1m------[0m
+RPO                   15           40.000 BREACHED
+RTO                   60           80.000 BREACHED
+
+
+[32;1mgate_id[0m[32;1m status[0m[32;1m evidence_id    [0m[32;1m check[0m
+[32;1m-------[0m [32;1m------[0m [32;1m-----------    [0m [32;1m-----[0m
+G01     PASS   DEMO-BREACH-G01 Incident scope and authority recorded
+G02     PASS   DEMO-BREACH-G02 Primary writer isolation confirmed
+G03     PASS   DEMO-BREACH-G03 Recovery point integrity attested
+G04     PASS   DEMO-BREACH-G04 Approved recovery approach reviewed
+G05     PASS   DEMO-BREACH-G05 Authentication and authorized access tested
+G06     PASS   DEMO-BREACH-G06 Password-management workflow tested
+G07     PASS   DEMO-BREACH-G07 Session and recording workflow tested
+G08     PASS   DEMO-BREACH-G08 Application credential workflow tested
+G09     PASS   DEMO-BREACH-G09 Audit and security controls verified
+G10     PASS   DEMO-BREACH-G10 Business owner acceptance recorded
+
+Decision: HOLD | PASS=10 FAIL=0 PENDING=0
+Blockers: RPO: BREACHED; RTO: BREACHED
+Fictional offline exercise; not production recovery approval

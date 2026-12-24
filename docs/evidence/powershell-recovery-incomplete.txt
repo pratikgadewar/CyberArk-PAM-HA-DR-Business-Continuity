@@ -1,0 +1,24 @@
+Scenario: DEMO-INCOMPLETE
+
+[32;1mobjective[0m[32;1m target_minutes[0m[32;1m observed_minutes[0m[32;1m status[0m
+[32;1m---------[0m [32;1m--------------[0m [32;1m----------------[0m [32;1m------[0m
+RPO                   15                  UNKNOWN
+RTO                   60                  UNKNOWN
+
+
+[32;1mgate_id[0m[32;1m status [0m[32;1m evidence_id        [0m[32;1m check[0m
+[32;1m-------[0m [32;1m------ [0m [32;1m-----------        [0m [32;1m-----[0m
+G01     PASS    DEMO-INCOMPLETE-G01 Incident scope and authority recorded
+G02     PENDING                     Primary writer isolation confirmed
+G03     PENDING                     Recovery point integrity attested
+G04     PASS    DEMO-INCOMPLETE-G04 Approved recovery approach reviewed
+G05     PENDING                     Authentication and authorized access tested
+G06     PENDING                     Password-management workflow tested
+G07     PENDING                     Session and recording workflow tested
+G08     PENDING                     Application credential workflow tested
+G09     PENDING                     Audit and security controls verified
+G10     PENDING                     Business owner acceptance recorded
+
+Decision: HOLD | PASS=2 FAIL=0 PENDING=8
+Blockers: G02: PENDING; G03: PENDING; G05: PENDING; G06: PENDING; G07: PENDING; G08: PENDING; G09: PENDING; G10: PENDING; RPO: UNKNOWN; RTO: UNKNOWN
+Fictional offline exercise; not production recovery approval
