@@ -10,6 +10,7 @@
 ![Focus](https://img.shields.io/badge/Focus-HA%2FDR%20%26%20BCP-188076)
 ![Tests](https://img.shields.io/badge/Python%20Tests-18%20Passed-16825D)
 ![Scope](https://img.shields.io/badge/Scope-Offline%20Simulation-D47A36)
+![PowerShell](https://img.shields.io/badge/PowerShell-Runtime%20Verified-16825D)
 
 ## Project overview
 
@@ -52,7 +53,34 @@ REVIEW_READY means the *fictional input* meets example objectives and contains a
 - [Automated tests](tests/test_recovery.py) and [actual Python test output](docs/python-test-output.txt)
 - [Met result](docs/recovery-met-result.json) · [Breach result](docs/recovery-breach-result.json) · [Incomplete result](docs/recovery-incomplete-result.json)
 
-**Runtime status:** 18 automated Python tests passed in the preparation environment. PowerShell wrapper runtime testing is pending local execution. A real CyberArk DR exercise has not been performed.
+
+## Verified Runtime Execution
+
+**Execution date:** 25 December 2026  
+**Environment:** macOS, Python and PowerShell
+
+| Verification | Result |
+|---|---|
+| Automated Python tests | 18/18 Passed |
+| PowerShell recovery assessment | Successfully executed |
+| Scenario A — Objectives met | REVIEW_READY |
+| Scenario B — Objectives breached | HOLD |
+| Scenario C — Incomplete evidence | HOLD |
+| Recovery readiness gates | 10 evaluated per scenario |
+
+### Execution Evidence
+
+- [Python Automated Test Results](docs/evidence/python-test-results.txt)
+- [PowerShell — Objectives Met](docs/evidence/powershell-recovery-met.txt)
+- [PowerShell — Objectives Breached](docs/evidence/powershell-recovery-breach.txt)
+- [PowerShell — Incomplete Evidence](docs/evidence/powershell-recovery-incomplete.txt)
+
+All observed outcomes matched the expected offline exercise results.
+
+The execution demonstrates recovery assessment logic, RPO/RTO calculations, mandatory evidence validation and controlled recovery decision reporting using synthetic data.
+
+**Scope:** No live CyberArk infrastructure was accessed, modified or recovered.
+
 
 ## Reusable templates
 
